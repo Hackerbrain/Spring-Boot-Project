@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>New Students Added</title>
+</head>
+<body>
+<p>Dear Principal,</p>
+
+<p>The following students have been successfully added to the system:</p>
+
+<ul>
+    <th:block th:each="student : ${students}">
+        <li th:text="${student}"></li>
+    </th:block>
+</ul>
+
+<p>Please let us know if any further action is required.</p>
+
+<p>Regards,<br/>Anuvab<br/>Admin Team</p>
+</body>
+</html>
